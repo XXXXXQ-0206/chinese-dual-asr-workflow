@@ -2,6 +2,10 @@
 
 All notable changes to this project are documented here.
 
+## [1.0.1] - 2026-08-09
+
+- Upgraded GitHub Actions and CodeQL actions to their Node 24-compatible releases.
+
 ## [1.0.0] - 2026-08-09
 
 - Initial public release of the portable dual-ASR orchestration workflow.
