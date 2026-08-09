@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+venv_*/
+
+# Local ASR assets and generated workspaces
+models/
+model*/
+Fun-ASR/
+FireRedASR2S/
+audio/
+segments/
+output/
+transcripts/
+*.wav
+*.mp3
+*.mp4
+*.MP4
+*.jsonl
+*.log
+*.err.log
+
+# Local configuration and editor state
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/
+*.user
+*.suo
+
+# Build and OS noise
+dist/
+build/
+*.zip
+*.7z
+*.rar
+Thumbs.db
+Desktop.ini
