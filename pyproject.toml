@@ -1,0 +1,48 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "chinese-dual-asr-workflow"
+version = "1.0.0"
+description = "Portable, raw-output orchestration for local Fun-ASR-Nano and FireRedASR2-AED Chinese ASR."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+authors = [{ name = "Chinese Dual ASR Workflow Contributors" }]
+keywords = ["asr", "speech-recognition", "chinese", "funasr", "fireredasr"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: Apache Software License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Topic :: Multimedia :: Sound/Audio :: Speech",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["build>=1.2", "pytest>=8.0", "ruff>=0.8"]
+
+[project.scripts]
+dual-asr-segment = "chinese_dual_asr.segment:main"
+dual-asr-run-funasr = "chinese_dual_asr.funasr_runner:main"
+dual-asr-run-firered = "chinese_dual_asr.firered_runner:main"
+dual-asr-render-raw = "chinese_dual_asr.render:main"
+dual-asr-review-workspace = "chinese_dual_asr.review:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/chinese_dual_asr"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+target-version = "py310"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
