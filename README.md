@@ -1,10 +1,10 @@
-# Chinese Dual ASR Workflow
+# Dual ASR Workflow
 
 [English](README.md) | [中文](README.zh-CN.md)
 
 ## Project Overview
 
-`chinese-dual-asr-workflow` is a portable command-line workflow for high-accuracy Chinese transcription with two locally installed ASR engines: Fun-ASR-Nano and FireRedASR2-AED-L. It prepares silence-aware audio segments, runs each engine independently, keeps raw recognition text untouched, and creates a paired workspace for human proofreading.
+`dual-asr-workflow` is a portable command-line workflow for long-form transcription with two independently run local ASR engines. The current adapters and validation target Chinese speech through Fun-ASR-Nano and FireRedASR2-AED-L. It prepares silence-aware audio segments, runs each engine independently, keeps raw recognition text untouched, and creates a paired workspace for human proofreading.
 
 The repository contains orchestration code only. It does not ship model checkpoints, download weights, include media, or publish recognition results.
 
@@ -62,7 +62,7 @@ ruff check .
 ## Project Structure
 
 ```text
-src/chinese_dual_asr/  segmentation, raw render, review pairing, model adapters
+src/                   segmentation, raw render, review pairing, model adapters
 docs/                  English and Chinese manual workflow guides
 tests/                 dependency-free unit tests
 .github/               CI, CodeQL, and Dependabot configuration
@@ -83,6 +83,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Keep recordings, checkpoints, transcript
 The orchestration code is licensed under the [Apache License 2.0](LICENSE). Upstream ASR projects, model weights, and FFmpeg have their own licenses.
 
 ## FAQ
+
+**Is the workflow limited to Chinese speech?** The current adapters and validation cover Chinese speech. The orchestration is language-agnostic, and additional local ASR adapters can be added without changing its raw-output workflow.
 
 **Does this produce a polished final transcript?** No. It produces raw evidence and a paired review workspace; the final document is manually proofread.
 

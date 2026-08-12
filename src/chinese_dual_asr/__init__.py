@@ -1,3 +1,3 @@
-"""Portable orchestration primitives for independent, raw Chinese ASR runs."""
+"""Portable orchestration primitives for independent raw ASR runs."""
 
 __version__ = "1.0.1"

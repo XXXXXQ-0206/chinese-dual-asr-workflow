@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented here.
 
+## Unreleased
+
+- Renamed the public project and repository branding to `dual-asr-workflow`.
+- Generalized the project description while retaining the current Chinese model validation.
+- Kept the existing `chinese_dual_asr` Python namespace for compatibility.
+
 ## [1.0.1] - 2026-08-09
 
 - Upgraded GitHub Actions and CodeQL actions to their Node 24-compatible releases.

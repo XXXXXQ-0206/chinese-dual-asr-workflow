@@ -3,13 +3,13 @@ requires = ["hatchling>=1.25"]
 build-backend = "hatchling.build"
 
 [project]
-name = "chinese-dual-asr-workflow"
+name = "dual-asr-workflow"
 version = "1.0.1"
-description = "Portable, raw-output orchestration for local Fun-ASR-Nano and FireRedASR2-AED Chinese ASR."
+description = "Portable dual-model raw ASR orchestration and human proofreading workflow."
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "Apache-2.0" }
-authors = [{ name = "Chinese Dual ASR Workflow Contributors" }]
+authors = [{ name = "Dual ASR Workflow Contributors" }]
 keywords = ["asr", "speech-recognition", "chinese", "funasr", "fireredasr"]
 classifiers = [
   "Development Status :: 5 - Production/Stable",
